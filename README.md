@@ -2,7 +2,7 @@
 
 Welkom bij mijn project! Dit is een eenvoudig voorbeeld om te leren werken met Git en GitHub.
 
-## Instalation
+## Installation
 
 1. Clone de repository
 2. Installeer de afhankelijkheden
